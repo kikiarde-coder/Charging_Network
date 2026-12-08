@@ -1,0 +1,26 @@
+EV Charging Network - Group 2 - MVP Part 1
+Example network: 10 stations, 33 charging points, 5 customers
+
+O1/O2/O6/C4/C5: Stations, AC/DC charging points, initial tariffs and statuses
+1 | Wien Mitte | Landstrasser Hauptstrasse 1, Wien | AC 0.30 EUR/kWh + 0.02 EUR/min | DC 0.50 EUR/kWh + 0.04 EUR/min | points: [Point 1: AC, AVAILABLE, Point 2: DC, OCCUPIED]
+2 | Wien Nord | Prager Strasse 10, Wien | AC 0.30 EUR/kWh + 0.02 EUR/min | DC 0.50 EUR/kWh + 0.04 EUR/min | points: [Point 1: AC, OUT_OF_ORDER, Point 2: AC, AVAILABLE, Point 3: DC, AVAILABLE]
+3 | Wien West | Huetteldorfer Strasse 20, Wien | AC 0.30 EUR/kWh + 0.02 EUR/min | DC 0.50 EUR/kWh + 0.04 EUR/min | points: [Point 1: AC, AVAILABLE, Point 2: AC, AVAILABLE, Point 3: DC, AVAILABLE, Point 4: DC, AVAILABLE]
+4 | Graz Zentrum | Herrengasse 5, Graz | AC 0.30 EUR/kWh + 0.02 EUR/min | DC 0.50 EUR/kWh + 0.04 EUR/min | points: [Point 1: AC, AVAILABLE, Point 2: AC, AVAILABLE, Point 3: AC, AVAILABLE, Point 4: DC, AVAILABLE, Point 5: DC, AVAILABLE]
+5 | Linz Zentrum | Landstrasse 12, Linz | AC 0.30 EUR/kWh + 0.02 EUR/min | DC 0.50 EUR/kWh + 0.04 EUR/min | points: [Point 1: AC, AVAILABLE, Point 2: DC, AVAILABLE]
+6 | Salzburg Nord | Linzer Bundesstrasse 30, Salzburg | AC 0.30 EUR/kWh + 0.02 EUR/min | DC 0.50 EUR/kWh + 0.04 EUR/min | points: [Point 1: AC, AVAILABLE, Point 2: DC, AVAILABLE, Point 3: DC, AVAILABLE]
+7 | Innsbruck Ost | Amraser Strasse 40, Innsbruck | AC 0.30 EUR/kWh + 0.02 EUR/min | DC 0.50 EUR/kWh + 0.04 EUR/min | points: [Point 1: AC, AVAILABLE, Point 2: AC, AVAILABLE, Point 3: DC, AVAILABLE, Point 4: DC, AVAILABLE]
+8 | Klagenfurt See | Villacher Strasse 50, Klagenfurt | AC 0.30 EUR/kWh + 0.02 EUR/min | DC 0.50 EUR/kWh + 0.04 EUR/min | points: [Point 1: AC, AVAILABLE, Point 2: AC, AVAILABLE, Point 3: AC, AVAILABLE, Point 4: DC, AVAILABLE, Point 5: DC, AVAILABLE]
+9 | St Poelten | Mariazeller Strasse 60, St Poelten | AC 0.30 EUR/kWh + 0.02 EUR/min | DC 0.50 EUR/kWh + 0.04 EUR/min | points: [Point 1: AC, AVAILABLE, Point 2: DC, AVAILABLE]
+10 | Bregenz Hafen | Seestrasse 7, Bregenz | AC 0.30 EUR/kWh + 0.02 EUR/min | DC 0.50 EUR/kWh + 0.04 EUR/min | points: [Point 1: AC, AVAILABLE, Point 2: AC, AVAILABLE, Point 3: DC, AVAILABLE]
+
+C1/O7: Registered customers
+1 | Anna Berger | anna@example.test | balance EUR 0
+2 | Ben Huber | ben@example.test | balance EUR 0
+3 | Clara Wolf | clara@example.test | balance EUR 0
+4 | David Steiner | david@example.test | balance EUR 0
+5 | Eva Gruber | eva@example.test | balance EUR 0
+Search ANNA: [1 | Anna Berger | anna@example.test | balance EUR 0]
+Search Nobody: []
+Clear search: [1 | Anna Berger | anna@example.test | balance EUR 0, 2 | Ben Huber | ben@example.test | balance EUR 0, 3 | Clara Wolf | clara@example.test | balance EUR 0, 4 | David Steiner | david@example.test | balance EUR 0, 5 | Eva Gruber | eva@example.test | balance EUR 0]
+
+Demo complete. Data is kept in memory only.
